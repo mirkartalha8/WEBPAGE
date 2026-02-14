@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Cart</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="webpagestyle.css">
+<style>
+body{
+    font-family:Arial;
+    background:#f4f6f9;
+}
+
+.active{
+    background-color: rgb(107, 206, 124);
+    border-radius: 4px ;
+    text-decoration: none;
+    
+}
+
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:40px auto;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+
+.cart-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+
+.item-info img{
+    width:80px;
+    margin-right:15px;
+    border-radius:8px;
+}
+
+
+.quantity input{
+    width:60px;
+    padding:5px;
+    font-size:16px;
+    text-align:center;
+}
+
+.btn{
+    padding:8px 15px;
+    background:#ff4d4d;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+</style>
+</head>
+<body>
+
+<div class="topbar">
+    <div class="menu">
+      <a href="index.html" target="_blank">Home</a>
+      <a href="https://www.mi.com/in/" target="_blank">Official Page</a>
+      <a href="https://www.mi.com/in/about/" target="_blank">About</a>
+      <a href="#" target="_blank">Services</a>
+      <a href="https://www.mi.com/in/support/" target="_blank">Contact</a>
+    </div>
+
+    <div class="order">
+      <a href="#account" >My Account</a>
+      <a href="#order" >My Orders</a>
+      <a href="cart.html">My Cart</a>
+
+    </div>
+    </div>
+
+
+<div class="container">
+
+    <div class="card cart-item">
+            <img src="https://via.placeholder.com/80">
+            <div>
+                <h4>Redmi 15C 5G</h4>
+                <p>8GB RAM | 128GB</p>
+            </div>
+
+        <div class="quantity">
+            <label>Qty:</label>
+            <input type="number" value="1" min="1">
+        </div>
+
+        <div>
+            <p>₹12,499</p>
+            <button class="btn">Remove</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <div>
+            Total: ₹12,499
+        </div>
+        <br>
+        <a href="checkout.html"><button class="btn">Proceed to Checkout</button></a>
+    </div>
+
+</div>
+
+</body>
+</html>

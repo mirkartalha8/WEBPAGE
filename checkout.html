@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Checkout</title>
+<link rel="stylesheet" href="webpagestyle.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+}
+
+.nav{
+    width: 200px;
+    background:#111;
+    color:white;
+    padding:15px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.container{
+    width:90%;
+    max-width:800px;
+    margin:40px auto;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    margin-bottom:25px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+
+
+.section-title{
+    font-size:20px;
+    margin-bottom:20px;
+    border-left:5px solid #ff4d4d;
+    padding-left:10px;
+}
+
+
+.form-group{
+    margin-bottom:15px;
+    margin-right: 15px;
+}
+
+label{
+    display:block;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+input, select, textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:14px;
+}
+
+textarea{
+    resize:none;
+}
+
+
+.row{
+    display:flex;
+    gap:15px;
+}
+
+.row .form-group{
+    flex:1;
+}
+
+
+.btn{
+    width:100%;
+    padding:12px;
+    background:#ff4d4d;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#e60000;
+}
+
+.banner{
+    max-width: 10%;
+    text-align: center;
+    padding: 20px;
+    margin-left: 45%;
+    background-color: #ff4d4d;
+    border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+@media(max-width:600px){
+    .row{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+<body>
+
+    <div class="topbar">
+    <div class="menu">
+      <a href="index.html" target="_blank">Home</a>
+      <a href="https://www.mi.com/in/" target="_blank">Official Page</a>
+      <a href="https://www.mi.com/in/about/" target="_blank">About</a>
+      <a href="https://www.mi.com/in/support/" target="_blank">Contact</a>
+    </div>
+
+    <div class="order">
+      <a href="#account" >My Account</a>
+      <a href="#order" >My Orders</a>
+      <a href="cart.html">My Cart</a>
+
+    </div>
+   
+    </div>
+
+ <div class="banner">Checkout</div>
+<div class="container">
+
+   
+    <div class="card">
+        <div class="section-title">Customer Information</div>
+
+        <div class="row">
+            <div class="form-group">
+                <label>First Name</label>
+                <input type="text" placeholder="Talha">
+            </div>
+
+            <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" placeholder="Mirkar">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="example@email.com">
+        </div>
+
+        <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="9876543210">
+        </div>
+
+        <div class="form-group">
+            <label>Shipping Address</label>
+            <textarea rows="3" placeholder="Full address..."></textarea>
+        </div>
+
+        <div class="row">
+            <div class="form-group">
+                <label>City</label>
+                <input type="text" placeholder="Mumbai">
+            </div>
+
+            <div class="form-group">
+                <label>Pincode</label>
+                <input type="text" placeholder="123456">
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="card">
+        <div class="section-title">Payment Information</div>
+
+        <div class="form-group">
+            <label>Payment Method</label>
+            <select>
+                <option>Credit / Debit Card</option>
+                <option>UPI</option>
+                <option>Cash on Delivery</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Cardholder Name</label>
+            <input type="text" placeholder="Name on card">
+        </div>
+
+        <div class="form-group">
+            <label>Card Number</label>
+            <input type="text" placeholder="1234 5678 9012 3456">
+        </div>
+
+        <div class="row">
+            <div class="form-group">
+                <label>Expiry Date</label>
+                <input type="text" placeholder="MM/YY">
+            </div>
+
+            <div class="form-group">
+                <label>CVV</label>
+                <input type="password" placeholder="123">
+            </div>
+        </div>
+
+        <button class="btn">Place Order</button>
+    </div>
+
+</div>
+
+</body>
+</html>

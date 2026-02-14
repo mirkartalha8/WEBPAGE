@@ -1,0 +1,18 @@
+strike
+tt
+ins
+big
+small
+page no 40
+em
+strong
+abbr
+acronym
+page 45
+dfn
+blockquote
+cite
+code
+kbd
+pre
+address
